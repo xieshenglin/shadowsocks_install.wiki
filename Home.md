@@ -1,4 +1,4 @@
-**# 关于本脚本：**
+# **关于本脚本：**
 
 一键安装 ShadowsocksR 服务端脚本。
 
@@ -6,13 +6,15 @@
 
 并参考了连接：https://www.91yun.org/archives/2079
 
-**# 本脚本适用环境：**
+
+# **本脚本适用环境：**
 
 系统支持：CentOS6,7，Debian，Ubuntu
 
 内存要求：≥128M
 
 日期：2016 年 05 月 12 日
+
 
 # **脚本默认配置：**
 
@@ -21,6 +23,7 @@
 客户端端口：1080
 
 密码：自己设定（如不设定，默认为m）
+
 
 # **我主要修改了：**
 
@@ -34,6 +37,7 @@
 
 修改的内容主要是我自己的一些默认设置，所以大家对这些没需求的话可以继续使用teddysun的原版脚本。
 
+
 # **一键脚本的安装：**
 
 root用户登录，运行以下命令：
@@ -42,21 +46,22 @@ root用户登录，运行以下命令：
 
 本脚本安装完成后，已将 ShadowsocksR 自动加入开机自启动。
 
+
 # **卸载方法：**
 
 使用 root 用户登录，运行以下命令：
 
-./shadowsocksR.sh uninstall
-***
+> ./shadowsocksR.sh uninstall
 
 
-升级方法：
+# **升级方法：**
 
 > cd /usr/local/shadowsocks/shadowsocks
 
 > git pull
 
-使用命令：
+
+# **使用命令：**
 
 启动：/etc/init.d/shadowsocks start
 
@@ -78,10 +83,10 @@ root用户登录，运行以下命令：
 
 https://github.com/breakwa11/shadowsocks-rss/wiki/Server-Setup
 
-参考连接：参考链接：
+_参考连接：_
 
-https://github.com/breakwa11/shadowsocks-rss
+_https://github.com/breakwa11/shadowsocks-rss_
 
-https://shadowsocks.be/9.html
+_https://shadowsocks.be/9.html_
 
-https://www.91yun.org/archives/2079
+_https://www.91yun.org/archives/2079_
