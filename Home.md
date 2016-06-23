@@ -9,7 +9,7 @@
 
 # **本脚本适用环境：**
 
-系统支持：CentOS6,7，Debian，Ubuntu
+系统支持：CentOS6，7，Debian，Ubuntu
 
 内存要求：≥128M
 
